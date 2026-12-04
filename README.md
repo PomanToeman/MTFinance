@@ -14,16 +14,17 @@ institution.
 ## Key Features
 
 ### Categories & Tracking Engine
-- **Hierarchical Categories**: Organise expenses and income across multi-level category trees (up to 5 levels of depth) with parent category spending rollups and monthly budget limits.
-- **Default System Categories**: Pre-configured root categories for General Expenses, Groceries & Utilities, Income, Account Transfers, and Other fallback transactions.
+- **Hierarchical Categories**: Organise expenses and income across multi-level category trees (up to 5 levels of depth) with parent category spending rollups and monthly budget limits. Automatic budget updates when sub-category budget updates. 
+- **Default System Categories**: Pre-configured root categories for General Expenses, Income, Account Transfers, and Other (as a category) fallback transactions, which are ancestors to all other cutsom made categories. Groceries and ultlities being default expense categories. 
 
 ### Transactions & CSV Import
 - **Transaction Management**: Manual entry and editing of transactions with multi-category tagging, amounts, dates, notes, and transaction types (Expense, Income, Account Transfer).
 - **CSV Transaction Import**: Import transactions from bank export CSV files with live data preview tables, column count validation, and alias auto-detection.
 
-### Settings & System Preferences
+### Settings & System Preferences with persistance
 - **App Data Management**: Secure application data reset options (wipe all data / transactions) with confirmation dialogs.
-- **Configurable Page Size**: Adjustable list pagination size (default 10 items, range 1–100) persisted in `SystemPreferences`.
+- **Configurable Date and currency formatting**: Can be change through a wide array of options to your preference (i.e. ISO date). Default being 'dd/MM/YYYY' and 'NZD $' respectively.
+- **Configurable Page Size**: Adjustable list pagination size (default 10 items, range 1–100).
 
 ### Forms, Dashboards & UI Polish
 - **Interactive Forms**: Streamlined category and transaction forms equipped with global focus management, IME action navigation (`Next` / `Done`), keyboard dismissal on tap, and hybrid calendar date pickers.
